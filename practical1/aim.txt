@@ -1,0 +1,8 @@
+Aim:
+To understand the Client–Server architecture and observe HTTP requests and responses using Browser Developer Tools.
+
+Objectives:
+
+To understand how a client (browser) communicates with a web server.
+To study the structure of HTTP requests and responses (methods, headers, status codes).
+To use the Network tab in Browser Developer Tools to inspect requests, responses, and loading time of web resources.
