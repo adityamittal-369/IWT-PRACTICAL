@@ -1,0 +1,9 @@
+Practical No: 13
+
+AIM:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+OBJECTIVE:
+1. Understand the CSS box model.
+2. Use margin, padding, border, background, width and height to design cards.
+3. Use the box-sizing property to control element sizing.

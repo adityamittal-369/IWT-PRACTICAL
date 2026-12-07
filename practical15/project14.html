@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Campus Cafe</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Box sizing */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef7ed;
+            color: #263d2b;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Header */
+        header {
+            background-color: #28613b;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin: 0;
+            color: #d9f0df;
+        }
+
+        /* Menu section */
+        .container {
+            background-color: #dcefdc;
+            padding: 20px;
+            margin: 20px auto;
+            border: 1px solid #b8d8ba;
+            border-radius: 10px;
+        }
+
+        .container h2 {
+            text-align: center;
+            color: #28613b;
+            margin-top: 0;
+        }
+
+        /* Flexbox menu layout */
+        .menu {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: stretch;
+            gap: 15px;
+        }
+
+        /* Individual food cards */
+        .food-card {
+            flex: 1 1 calc(33.33% - 15px);
+            min-width: 190px;
+            padding: 15px;
+            border: 1px solid #b8d8ba;
+            border-radius: 10px;
+            background-color: white;
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .food-icon {
+            font-size: 38px;
+            background-color: #e5f4e5;
+            padding: 10px;
+            border-radius: 8px;
+        }
+
+        .food-card h3 {
+            color: #28613b;
+            margin: 10px 0 5px;
+        }
+
+        .food-card p {
+            font-size: 13px;
+            line-height: 1.5;
+            margin: 5px 0;
+        }
+
+        .price {
+            color: #21834a;
+            font-size: 18px !important;
+            font-weight: bold;
+        }
+
+        button {
+            background-color: #28613b;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 650px) {
+
+            body {
+                padding: 12px;
+            }
+
+            .menu {
+                flex-direction: column;
+            }
+
+            .food-card {
+                width: 100%;
+                min-width: 0;
+            }
+
+        }
+
+        /* Footer */
+        footer {
+            background-color: #28613b;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 10px;
+        }
+
+        footer p {
+            margin: 4px;
+        }
+
+        /* Print layout */
+        @media print {
+
+            @page {
+                size: A4 portrait;
+                margin: 10mm;
+            }
+
+            body {
+                padding: 0;
+                background-color: white;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .container {
+                margin: 12px 0;
+            }
+
+            .menu {
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+
+            .food-card {
+                flex: 1 1 calc(33.33% - 10px);
+                min-width: 0;
+                padding: 10px;
+                break-inside: avoid;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CAMPUS CAFE</h1>
+        <p>Fresh Food | Healthy Choices | Great Taste</p>
+    </header>
+
+    <!-- Food Menu -->
+    <div class="container">
+
+        <h2>OUR SPECIAL MENU</h2>
+
+        <div class="menu">
+
+            <!-- Food 1 -->
+            <div class="food-card">
+                <div class="food-icon">🥗</div>
+                <h3>Fresh Salad</h3>
+                <p>Fresh vegetables with delicious dressing.</p>
+                <p class="price">₹120</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 2 -->
+            <div class="food-card">
+                <div class="food-icon">🍕</div>
+                <h3>Cheese Pizza</h3>
+                <p>Cheesy pizza topped with fresh herbs.</p>
+                <p class="price">₹220</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 3 -->
+            <div class="food-card">
+                <div class="food-icon">🥪</div>
+                <h3>Veg Sandwich</h3>
+                <p>Toasted sandwich with fresh vegetables.</p>
+                <p class="price">₹100</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 4 -->
+            <div class="food-card">
+                <div class="food-icon">🍜</div>
+                <h3>Veg Noodles</h3>
+                <p>Delicious noodles with crunchy vegetables.</p>
+                <p class="price">₹150</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 5 -->
+            <div class="food-card">
+                <div class="food-icon">🍩</div>
+                <h3>Chocolate Donut</h3>
+                <p>Soft donut covered with chocolate.</p>
+                <p class="price">₹80</p>
+                <button>Order Now</button>
+            </div>
+
+            <!-- Food 6 -->
+            <div class="food-card">
+                <div class="food-icon">🥤</div>
+                <h3>Cold Coffee</h3>
+                <p>Refreshing chilled coffee with cream.</p>
+                <p class="price">₹110</p>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>CAMPUS CAFE | Fresh Food, Happy Moments</p>
+        <p>Contact: campuscafe@example.com</p>
+    </footer>
+
+</body>
+</html>

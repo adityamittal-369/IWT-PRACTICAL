@@ -1,0 +1,9 @@
+Practical No: 11
+
+AIM:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+OBJECTIVE:
+1. Understand and apply inline, internal and external CSS.
+2. Use selectors, colors, units and typography properties.
+3. Apply basic text styling and link an external stylesheet (style.css) to an HTML page.

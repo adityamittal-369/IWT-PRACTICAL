@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile</title>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; width: 100%; font-family: Arial, sans-serif; color: #263238; }
+#profile { width: 100%; min-height: 100vh; padding: 12px; border: 4px solid #17365d; background-color: #f0f5ff; }
+.header { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 10px; padding: 8px 5px; }
+.header-side { flex: 1; text-align: center; background-color: #d9eafa; color: #174a7e; padding: 12px 5px; font-size: 14px; font-weight: bold; }
+.header-center { flex: 2; text-align: center; }
+h1 { color: #17365d; margin: 4px; font-size: 28px; }
+h2 { color: #007c91; margin: 5px; font-size: 19px; }
+.heading { color: white; padding: 9px; text-align: center; margin: 8px 0; }
+a[target="_blank"] { color: #0759a5; font-weight: bold; }
+table, th, td { border: 1px solid #8296a8; border-collapse: collapse; padding: 9px; }
+table { width: 100%; }
+th { background-color: #c5dff5; color: #17365d; }
+td { background-color: white; }
+.row { display: flex; gap: 10px; width: 100%; margin-bottom: 3px; }
+.column { flex: 1; min-width: 0; }
+.personal .heading { background-color: #1565a8; }
+.personal td { background-color: #e3f2fd; }
+.contact .heading { background-color: #7046a0; }
+.contact td { background-color: #f0e6ff; }
+.academic .heading { background-color: #a66b00; }
+.academic td { background-color: #fff4cc; }
+.skills .heading { background-color: #21835b; }
+.skills td { background-color: #dcf5e8; }
+.achievement .heading { background-color: #c45b26; }
+.achievement td { background-color: #ffeadc; }
+.career .heading { background-color: #008b95; }
+.career td { background-color: #d9f5f5; }
+.hobbies .heading { background-color: #ad477d; }
+.hobbies td { background-color: #fce4f1; }
+.strengths .heading { background-color: #6250a0; }
+.strengths td { background-color: #eee9ff; }
+.highlight { color: green; font-weight: bold; }
+p { color: #1676a3; }
+.special { color: #d35400; }
+#unique { color: #7040a0; }
+body { line-height: 1.4; }
+</style>
+</head>
+<body>
+<div id="profile">
+<div class="header">
+<div class="header-side">DEPARTMENT OF<br>COMPUTER SCIENCE<br><hr>B.TECH CSE</div>
+<div class="header-center">
+<h1>CHITKARA UNIVERSITY</h1>
+<h2>STUDENT PROFILE & PORTFOLIO</h2>
+</div>
+<div class="header-side">ACADEMIC SESSION<br>2026 – 2027<br><hr>FIRST YEAR STUDENT</div>
+</div>
+<hr>
+<div class="row">
+<div class="column personal">
+<h3 class="heading">Personal Information</h3>
+<table>
+<tr><td><b>Student Name</b></td><td>Aditya Mittal</td></tr>
+<tr><td><b>Course</b></td><td>B.Tech CSE</td></tr>
+<tr><td><b>Academic Year</b></td><td>First Year</td></tr>
+<tr><td><b>University</b></td><td>Chitkara University</td></tr>
+<tr><td><b>Department</b></td><td>Computer Science</td></tr>
+<tr><td><b>Student Status</b></td><td class="highlight">Active</td></tr>
+</table>
+</div>
+<div class="column contact">
+<h3 class="heading">Contact Information</h3>
+<table>
+<tr><td><b>Email</b></td><td>aditya@example.com</td></tr>
+<tr><td><b>Phone</b></td><td>+91 9876543210</td></tr>
+<tr><td><b>Location</b></td><td>India</td></tr>
+<tr><td><b>LinkedIn</b></td><td><a href="https://www.linkedin.com/" target="_blank">My Profile</a></td></tr>
+<tr><td><b>GitHub</b></td><td><a href="https://github.com/" target="_blank">My Projects</a></td></tr>
+<tr><td><b>Availability</b></td><td>Open to Learning</td></tr>
+</table>
+</div>
+</div>
+<div class="row">
+<div class="column academic">
+<h3 class="heading">Academic Performance</h3>
+<table>
+<tr><th>Subject</th><th>Performance</th></tr>
+<tr><td>Programming in C</td><td>Good</td></tr>
+<tr><td>Web Development</td><td class="highlight">Excellent</td></tr>
+<tr><td>Mathematics</td><td>Good</td></tr>
+<tr><td>Computer Fundamentals</td><td>Very Good</td></tr>
+<tr><td>Digital Electronics</td><td>Good</td></tr>
+</table>
+</div>
+<div class="column skills">
+<h3 class="heading">Technical Skills</h3>
+<table>
+<tr><th>Skill</th><th>Level</th></tr>
+<tr><td>HTML</td><td>Intermediate</td></tr>
+<tr><td>CSS</td><td>Beginner</td></tr>
+<tr><td>C Programming</td><td>Beginner</td></tr>
+<tr><td>Problem Solving</td><td>Learning</td></tr>
+<tr><td>MS Office</td><td>Good</td></tr>
+<tr><td>Python Basics</td><td>Learning</td></tr>
+<tr><td>Git & GitHub</td><td>Beginner</td></tr>
+</table>
+</div>
+<div class="column achievement">
+<h3 class="heading">Achievements</h3>
+<table>
+<tr><th>Achievement</th><th>Details</th></tr>
+<tr><td>My Bharat</td><td>Participation</td></tr>
+<tr><td>Certification</td><td>University of Virginia</td></tr>
+<tr><td>Learning</td><td>Online Courses</td></tr>
+<tr><td>Activities</td><td>Technical Events</td></tr>
+<tr><td>Projects</td><td>Web Development</td></tr>
+</table>
+</div>
+</div>
+<div class="row">
+<div class="column career">
+<h3 class="heading">Career Objectives</h3>
+<table>
+<tr><td>
+<p>To become a skilled software developer and build innovative technology solutions.</p>
+<p class="special">To improve programming, logical thinking and problem-solving abilities.</p>
+<p id="unique">To explore new technologies and contribute to real-world projects.</p>
+<p>To gain practical experience through projects, teamwork and continuous learning.</p>
+</td></tr>
+</table>
+</div>
+<div class="column hobbies">
+<h3 class="heading">Hobbies & Interests</h3>
+<table>
+<tr><td>Learning New Technologies</td><td>Reading</td></tr>
+<tr><td>Programming</td><td>Exploring Computers</td></tr>
+<tr><td>Problem Solving</td><td>Creative Thinking</td></tr>
+</table>
+</div>
+<div class="column strengths">
+<h3 class="heading">Personal Strengths</h3>
+<table>
+<tr><td>Quick Learner</td></tr>
+<tr><td>Positive Attitude</td></tr>
+<tr><td>Time Management</td></tr>
+<tr><td>Teamwork</td></tr>
+</table>
+</div>
+</div>
+</div>
+</body>
+</html>

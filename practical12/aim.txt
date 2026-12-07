@@ -1,0 +1,9 @@
+Practical No: 12
+
+AIM:
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+OBJECTIVE:
+1. Apply element, class, ID, attribute and combined selectors.
+2. Understand CSS specificity and how conflicting rules are resolved.
+3. Understand inheritance of properties from parent to child elements.

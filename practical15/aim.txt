@@ -1,0 +1,9 @@
+Practical No: 15
+
+AIM:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+OBJECTIVE:
+1. Understand responsive web design.
+2. Use viewport units, relative units, breakpoints and media queries.
+3. Make the webpage display properly on mobile phones, tablets and desktops.

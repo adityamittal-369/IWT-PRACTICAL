@@ -1,0 +1,9 @@
+Practical No: 7
+
+AIM:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+OBJECTIVE:
+1. Apply built-in HTML5 form validation without JavaScript.
+2. Use required, pattern, min, max, minlength, maxlength and email input types.
+3. Ensure the data entered by the user is correct and complete before submission.
