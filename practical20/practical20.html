@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University</title>
+<style>
+        * {
+            box-sizing: border-box;
+        }
+ body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eef2ff;
+        }
+header {
+            background: linear-gradient(to right, #172554, #4338ca);
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+header h1 {
+            margin: 5px;
+            font-size: 28px;
+        }
+header p {
+            margin: 5px;
+        }
+ nav {
+            background-color: #111827;
+            text-align: center;
+            padding: 12px;
+        }
+ nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+        }
+nav a:hover {
+            color: #facc15;
+        }
+.container {
+            width: 96%;
+            margin: auto;
+        }
+.welcome {
+            background-color: #dbeafe;
+            text-align: center;
+            padding: 15px;
+            margin-top: 12px;
+            border-radius: 8px;
+        }
+.welcome h2 {
+            color: #1e3a8a;
+            margin: 5px;
+        }
+ .row {
+            display: flex;
+            gap: 12px;
+            margin-top: 12px;
+        }
+.box {
+            background-color: white;
+            border: 1px solid #c7d2fe;
+            border-radius: 8px;
+            padding: 12px;
+            flex: 1;
+            min-width: 0;
+            box-shadow: 0 2px 5px #cbd5e1;
+        }
+.box h3 {
+            color: #3730a3;
+            margin-top: 3px;
+            border-bottom: 2px solid #818cf8;
+            padding-bottom: 6px;
+        }
+
+        .box p, .box li {
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .notice {
+            background-color: #fef3c7;
+        }
+
+        .activities {
+            background-color: #dcfce7;
+        }
+
+        .contact {
+            background-color: #fce7f3;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 7px;
+            margin: 5px 0;
+            border: 1px solid #9ca3af;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #3730a3;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #1e1b4b;
+        }
+
+        footer {
+            background-color: #111827;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 12px;
+        }
+
+        @media (max-width: 650px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>CHITKARA UNIVERSITY</h1>
+        <p>LEARN | EXPLORE | ACHIEVE</p>
+        <p>Welcome to Our University Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to Chitkara University</h2>
+            <p>
+                We provide quality education, modern facilities
+                and opportunities for student development.
+            </p>
+        </section>
+
+        <div class="row">
+
+            <section class="box" id="about">
+                <h3>About University</h3>
+                <p>
+                    Chitkara University is known for its quality
+                    education and practical learning environment.
+                </p>
+                <p>
+                    Our aim is to develop knowledge, creativity
+                    and professional skills among students.
+                </p>
+            </section>
+
+            <section class="box" id="courses">
+                <h3>Our Courses</h3>
+                <ul>
+                    <li>B.Tech Computer Science</li>
+                    <li>BBA</li>
+                    <li>MBA</li>
+                    <li>BCA</li>
+                    <li>Mechanical Engineering</li>
+                </ul>
+            </section>
+
+            <section class="box" id="facilities">
+                <h3>Our Facilities</h3>
+                <ul>
+                    <li>Modern Computer Labs</li>
+                    <li>Library</li>
+                    <li>Sports Complex</li>
+                    <li>Hostel Facility</li>
+                    <li>Wi-Fi Campus</li>
+                </ul>
+            </section>
+
+        </div>
+
+        <div class="row">
+
+            <section class="box notice">
+                <h3>Latest Notices</h3>
+                <p>📢 Semester Examination Schedule</p>
+                <p>📢 Registration for New Courses</p>
+                <p>📢 Annual Tech Fest Announcement</p>
+            </section>
+
+            <section class="box activities">
+                <h3>Student Activities</h3>
+                <p>• Coding Competitions</p>
+                <p>• Technical Workshops</p>
+                <p>• Cultural Events</p>
+                <p>• Sports Activities</p>
+            </section>
+
+            <section class="box contact" id="contact">
+                <h3>Contact Us</h3>
+
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="2" placeholder="Your Message"></textarea>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+</div>
+ <section class="welcome">
+            <h3>Why Choose Our University?</h3>
+            <p>
+                Experienced Faculty | Modern Laboratories |
+                Career Guidance | Placement Support
+            </p>
+        </section>
+ </main>
+</body>
+</html>

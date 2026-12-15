@@ -1,0 +1,12 @@
+AIM
+To build a responsive Student Portal interface using Bootstrap 5 components.
+
+To implement Bootstrap Navbar and responsive navigation menus.
+
+To create interactive forms and buttons for student registration and login.
+
+To design attractive cards for displaying student information and courses.
+
+To use Bootstrap Grid System for organizing webpage layouts.
+
+To implement Bootstrap utility classes for spacing, colors, typography and alignment.

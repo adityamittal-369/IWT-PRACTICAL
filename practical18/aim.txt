@@ -1,0 +1,12 @@
+AIM
+To develop a responsive webpage layout using Bootstrap Grid System and Utility Classes.
+
+To understand the use of Bootstrap containers, rows and columns.
+
+To create responsive layouts using the Bootstrap 12-column grid system.
+
+To apply utility classes for spacing, colors, text alignment and backgrounds.
+
+To design attractive cards, navigation bars and content sections.
+
+To make the webpage responsive for different screen sizes.

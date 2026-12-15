@@ -1,0 +1,11 @@
+AIM: 1. To perform maintenance of a deployed website by updating webpage content.
+
+2. To identify and correct broken links and navigation errors.
+
+3. To validate HTML and CSS code and remove coding errors.
+
+4. To verify website accessibility and improve user experience.
+
+5. To test responsive website behavior on different screen sizes.
+
+6. To maintain a properly organized, accessible and user-friendly website.

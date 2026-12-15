@@ -1,0 +1,13 @@
+AIM:
+
+To develop an attractive and responsive webpage using HTML and CSS.
+
+To implement CSS Pseudo-Classes and Pseudo-Elements.
+
+To use :hover and :focus for interactive effects.
+
+To use ::before and ::after to add decorative content.
+
+To use ::first-letter and ::placeholder to style text elements.
+
+To improve the appearance and functionality of a webpage without modifying its HTML structure.

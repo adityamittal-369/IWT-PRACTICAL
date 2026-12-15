@@ -1,0 +1,11 @@
+AIM: 1. To develop a complete responsive website using HTML5, CSS3 and Bootstrap.
+
+2. To create an attractive webpage layout with proper navigation and content sections.
+
+3. To use Bootstrap components and grid system for responsive design.
+
+4. To integrate images, cards, forms and other interactive website elements.
+
+5. To test website functionality, responsiveness and optimize loading performance.
+
+6. To deploy the completed website using GitHub Pages.

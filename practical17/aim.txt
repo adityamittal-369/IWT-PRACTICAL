@@ -1,0 +1,13 @@
+AIM:
+
+To develop an attractive and responsive webpage using HTML and CSS.
+
+To implement CSS Transformations, Transitions and Keyframe Animations.
+
+To apply animation effects to images, buttons, cards and other interactive elements.
+
+To use transform, scale(), rotate() and translateY() properties for visual effects.
+
+To create smooth animations using transition and @keyframes.
+
+To improve the appearance and user experience of a webpage using CSS animations.

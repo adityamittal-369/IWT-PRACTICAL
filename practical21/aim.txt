@@ -1,0 +1,11 @@
+AIM: 1. To test a responsive website across different web browsers and screen sizes.
+
+2. To identify and fix cross-browser compatibility issues.
+
+3. To optimize images, CSS files and media resources for faster loading.
+
+4. To use responsive CSS techniques for different devices.
+
+5. To improve website loading speed and overall performance.
+
+6. To create a visually attractive and user-friendly responsive webpage.

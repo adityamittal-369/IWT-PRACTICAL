@@ -1,0 +1,12 @@
+AIM
+To identify and correct HTML5 and CSS3 errors in a college website using Browser Developer Tools.
+
+To inspect webpage elements and identify incorrect alignment and styling issues.
+
+To correct broken navigation links and HTML and CSS errors.
+
+To use Browser Developer Tools for debugging and testing webpage elements.
+
+To validate the corrected HTML and CSS code.
+
+To create a properly aligned and functional college website

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechNova College Website</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:0;background:#fff;font-family:Arial,sans-serif;font-size:14px}
+.main{width:100%;margin:0;padding:0;border:2px solid #172554}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+td,th{border:1px solid #64748b;padding:7px;text-align:center;vertical-align:middle}
+.header{background:#172554;color:white;padding:12px}
+.header h1{font-size:27px;margin:0;font-weight:bold}
+.header p{color:#facc15;font-size:13px}
+.navbar{background:#0f766e;padding:9px}
+.navbar a{color:white;text-decoration:none;margin:0 15px;font-weight:bold}
+.navbar a:hover{color:#facc15}
+.section-title{background:#facc15;color:#172554;text-align:center;padding:7px;font-weight:bold;font-size:17px}
+.welcome{background:#e0f2fe;padding:10px}
+.welcome h4{color:#0f766e;font-weight:bold}
+.about{background:#f0fdfa;padding:9px}
+.info{background:#e0f2fe}
+img{width:100%;height:105px;object-fit:cover;border-radius:5px;border:2px solid #0f766e}
+.card-title{font-weight:bold;color:#172554;padding:4px}
+button{background:#0f766e;color:white;border:0;padding:7px 20px;border-radius:5px}
+input,textarea{width:100%;padding:7px;border:1px solid #64748b;border-radius:5px}
+.contact{background:#f0fdfa}
+.footer{background:#172554;color:white;text-align:center;padding:9px}
+@media(max-width:600px){
+.navbar a{margin:0 5px;font-size:12px}
+td,th{padding:4px;font-size:11px}
+img{height:75px}
+.header h1{font-size:21px}
+}
+@media print{
+@page{
+size:A4 portrait;
+margin:4mm;
+}
+html,body{
+width:100%;
+height:100%;
+margin:0!important;
+padding:0!important;
+background:white!important;
+}
+body{
+-webkit-print-color-adjust:exact!important;
+print-color-adjust:exact!important;
+}
+.main{
+width:100%;
+height:288mm;
+min-height:288mm;
+margin:0;
+padding:0;
+border:1px solid #172554;
+}
+.main>table{
+width:100%;
+height:288mm;
+table-layout:fixed;
+}
+.main>table>tbody>tr:nth-child(1){height:22mm}
+.main>table>tbody>tr:nth-child(2){height:10mm}
+.main>table>tbody>tr:nth-child(3){height:34mm}
+.main>table>tbody>tr:nth-child(4){height:26mm}
+.main>table>tbody>tr:nth-child(5){height:34mm}
+.main>table>tbody>tr:nth-child(6){height:48mm}
+.main>table>tbody>tr:nth-child(7){height:30mm}
+.main>table>tbody>tr:nth-child(8){height:68mm}
+.main>table>tbody>tr:nth-child(9){height:16mm}
+.header{padding:5px}
+.header h1{font-size:22px}
+.header p{font-size:11px}
+.navbar{padding:5px}
+.navbar a{margin:0 12px;font-size:11px}
+.section-title{padding:6px;font-size:14px}
+td,th{padding:5px;font-size:10px}
+.welcome,.about{padding:6px}
+.welcome h4{font-size:19px}
+img{height:90px}
+.card-title{padding:4px}
+.contact{padding:8px}
+input,textarea{padding:6px}
+button{padding:6px 20px}
+.footer{padding:5px}
+tr,td,th{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="main">
+<table>
+<tr>
+<td colspan="3" class="header">
+<h1>TECHNOVA COLLEGE</h1>
+<p class="mb-0">LEARN | INNOVATE | SUCCEED</p>
+<small>Welcome to Our Official College Website</small>
+</td>
+</tr>
+<tr>
+<td colspan="3" class="navbar">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#facilities">Facilities</a>
+<a href="#contact">Contact</a>
+</td>
+</tr>
+<tr>
+<td colspan="3" id="home" class="welcome">
+<div class="section-title">WELCOME TO TECHNOVA COLLEGE</div>
+<h4 class="mt-2">Build Your Future With Technology</h4>
+<p class="mb-1">TechNova College provides quality education, modern facilities and practical learning opportunities to prepare students for a successful career.</p>
+</td>
+</tr>
+<tr>
+<td colspan="3" id="about" class="about">
+<div class="section-title">ABOUT OUR COLLEGE</div>
+<p class="mb-1 mt-2">Our college focuses on technical education, innovation, creativity and overall personality development. We provide a learning environment where students can develop their skills and knowledge.</p>
+</td>
+</tr>
+<tr>
+<td colspan="3">
+<div class="section-title" id="courses">OUR COURSES</div>
+<table>
+<tr class="info">
+<th>Computer Science</th>
+<th>Information Technology</th>
+<th>Mechanical Engineering</th>
+</tr>
+<tr>
+<td>B.Tech CSE</td>
+<td>B.Tech IT</td>
+<td>B.Tech ME</td>
+</tr>
+<tr>
+<td>Programming & AI</td>
+<td>Web Development</td>
+<td>Machine Design</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="3">
+<div class="section-title" id="facilities">CAMPUS GALLERY & FACILITIES</div>
+<table>
+<tr>
+<td>
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=500&q=75" alt="College Campus">
+<div class="card-title">Modern Campus</div>
+</td>
+<td>
+<img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=500&q=75" alt="Computer Lab">
+<div class="card-title">Computer Labs</div>
+</td>
+<td>
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=500&q=75" alt="Library">
+<div class="card-title">Digital Library</div>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="3">
+<div class="section-title">WHY CHOOSE US?</div>
+<table>
+<tr>
+<td class="info">✔ Experienced Faculty</td>
+<td class="info">✔ Modern Laboratories</td>
+<td class="info">✔ Placement Support</td>
+</tr>
+<tr>
+<td class="info">✔ Smart Classrooms</td>
+<td class="info">✔ Sports Facilities</td>
+<td class="info">✔ Practical Learning</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="3" id="contact">
+<div class="section-title">CONTACT & REGISTRATION</div>
+<table>
+<tr>
+<td width="50%" class="contact">
+<b>Contact Information</b><br>
+Email: info@technova.com<br>
+Phone: +91 9876543210<br>
+Address: Chandigarh, India
+</td>
+<td width="50%" class="contact">
+<b>Student Enquiry Form</b><br><br>
+<form>
+<input type="text" placeholder="Enter Your Name" required><br><br>
+<input type="email" placeholder="Enter Your Email" required><br><br>
+<textarea rows="2" placeholder="Your Message"></textarea><br><br>
+<button type="submit">Submit</button>
+</form>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td colspan="3" class="footer">
+<b>TECHNOVA COLLEGE</b><br>
+© 2026 All Rights Reserved | Designed Using HTML5, CSS3 & Bootstrap
+</td>
+</tr>
+</table>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

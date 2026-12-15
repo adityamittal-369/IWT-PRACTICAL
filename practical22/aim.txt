@@ -1,0 +1,11 @@
+AIM: 1. To create and deploy an optimized static website using GitHub Pages.
+
+2. To create and configure a GitHub repository for website hosting.
+
+3. To upload the required HTML, CSS and image files to the repository.
+
+4. To configure GitHub Pages for publishing the website.
+
+5. To test the deployed website using its live URL.
+
+6. To make the website accessible online through GitHub Pages.

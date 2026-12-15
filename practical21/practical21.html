@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore The World</title>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ body {
+            font-family: Arial, sans-serif;
+            background-color: #fff7ed;
+        }
+ header {
+            background: linear-gradient(to right, #7c2d12, #ea580c, #f59e0b);
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+header h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+nav {
+            background-color: #431407;
+            padding: 13px;
+            text-align: center;
+        }
+ nav a {
+            color: white;
+            text-decoration: none;
+            margin: 20px;
+            font-weight: bold;
+        }
+nav a:hover {
+            color: #facc15;
+        }
+.welcome {
+            background-color: #fef3c7;
+            text-align: center;
+            padding: 17px;
+            margin: 12px;
+            border-radius: 8px;
+        }
+.welcome h2 {
+            color: #9a3412;
+            margin-bottom: 7px;
+        }
+.container {
+            width: 97%;
+            margin: auto;
+        }
+.heading {
+            text-align: center;
+            color: #9a3412;
+            margin: 15px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .card {
+            border-radius: 9px;
+            overflow: hidden;
+            text-align: center;
+            border: 2px solid white;
+            box-shadow: 0 3px 7px #d6b89c;
+        }
+
+        .card img {
+            width: 100%;
+            height: 155px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card h3 {
+            padding: 9px 5px 4px;
+            color: #7c2d12;
+        }
+
+        .card p {
+            padding: 5px 10px 12px;
+            font-size: 13px;
+            color: #44403c;
+        }
+
+        .one {
+            background-color: #fed7aa;
+        }
+
+        .two {
+            background-color: #bfdbfe;
+        }
+
+        .three {
+            background-color: #bbf7d0;
+        }
+
+        .four {
+            background-color: #fbcfe8;
+        }
+
+        .five {
+            background-color: #ddd6fe;
+        }
+
+        .six {
+            background-color: #fef08a;
+        }
+
+        .row {
+            display: flex;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .box {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .box h3 {
+            margin-bottom: 8px;
+        }
+
+        .box p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .features {
+            background-color: #a7f3d0;
+        }
+
+        .offers {
+            background-color: #fecaca;
+        }
+
+        .tips {
+            background-color: #c7d2fe;
+        }
+
+        .media {
+            background-color: #fde68a;
+            padding: 15px;
+            text-align: center;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+
+        .media h2 {
+            color: #92400e;
+            margin-bottom: 10px;
+        }
+
+        .media video {
+            width: 55%;
+            max-height: 180px;
+        }
+
+        footer {
+            background-color: #431407;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        @media(max-width: 700px) {
+            .gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .row {
+                flex-direction: column;
+            }
+
+            .media video {
+                width: 100%;
+            }
+        }
+
+        @media(max-width: 450px) {
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>🌍 EXPLORE THE WORLD</h1>
+        <p>Discover Beautiful Places | Enjoy New Adventures</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#features">Features</a>
+        <a href="#media">Media</a>
+    </nav>
+
+    <section class="welcome">
+        <h2>Welcome to Our Travel Website</h2>
+        <p>
+            Explore amazing destinations, enjoy beautiful landscapes
+            and create unforgettable memories with us.
+        </p>
+    </section>
+
+    <main class="container">
+
+        <h2 class="heading" id="gallery">✦ BEAUTIFUL DESTINATIONS ✦</h2>
+
+        <section class="gallery">
+
+            <div class="card one">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&q=70"
+                alt="Mountain View" loading="lazy">
+                <h3>Mountain Beauty</h3>
+                <p>Explore peaceful mountains and enjoy fresh air.</p>
+            </div>
+
+            <div class="card two">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70"
+                alt="Beautiful Beach" loading="lazy">
+                <h3>Beautiful Beaches</h3>
+                <p>Relax near blue oceans and golden sandy beaches.</p>
+            </div>
+
+            <div class="card three">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=600&q=70"
+                alt="City View" loading="lazy">
+                <h3>Modern Cities</h3>
+                <p>Discover amazing cities and beautiful architecture.</p>
+            </div>
+
+            <div class="card four">
+                <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=70"
+                alt="Lake View" loading="lazy">
+                <h3>Nature Escape</h3>
+                <p>Enjoy green forests, lakes and natural beauty.</p>
+            </div>
+
+            <div class="card five">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=70"
+                alt="Snow Mountains" loading="lazy">
+                <h3>Adventure Trips</h3>
+                <p>Experience exciting trips and mountain adventures.</p>
+            </div>
+
+            <div class="card six">
+                <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&q=70"
+                alt="Ocean View" loading="lazy">
+                <h3>Ocean World</h3>
+                <p>Discover amazing sea views and ocean life.</p>
+            </div>
+
+        </section>
+
+        <section class="row" id="features">
+
+            <div class="box features">
+                <h3>🌍 Our Features</h3>
+                <p>Beautiful Destinations</p>
+                <p>Affordable Travel Packages</p>
+                <p>Experienced Travel Guides</p>
+            </div>
+
+            <div class="box offers">
+                <h3>🎁 Special Offers</h3>
+                <p>Summer Holiday Packages</p>
+                <p>Family Trip Discounts</p>
+                <p>Weekend Travel Deals</p>
+            </div>
+
+            <div class="box tips">
+                <h3>✈️ Travel Tips</h3>
+                <p>Carry Important Documents</p>
+                <p>Plan Your Journey Early</p>
+                <p>Keep Your Camera Ready</p>
+            </div>
+</section>
+<section class="media" id="media">
+            <h2>🎬 Travel Media</h2>
+            <p>Watch beautiful travel videos and explore new places.</p>
+<video controls preload="none"
+            poster="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=70">
+                <source src="travel.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+        </section>
+</main>
+</body>
+</html>
